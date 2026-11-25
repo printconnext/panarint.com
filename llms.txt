@@ -1,6 +1,6 @@
 # PANARIN ตรา พนารินทร์ — น้ำมังคุด ยาสีฟันสมุนไพร และสบู่มังคุด
 
-> เว็บไซต์ทางการของผลิตภัณฑ์ ตรา พนารินทร์ (PANARIN) ได้แก่ น้ำมังคุด ยาสีฟันสมุนไพร และสบู่มังคุด ดอกเกลือ ผลิตและจำหน่ายโดย บริษัท ทิพย์มงคล 555 จำกัด (Thipmongkol Co., Ltd.) จังหวัดสระบุรี ประเทศไทย
+> เว็บไซต์ทางการของผลิตภัณฑ์ ตรา พนารินทร์ (PANARIN) ได้แก่ น้ำมังคุด ยาสีฟันสมุนไพร และสบู่มังคุด ดอกเกลือ ผลิตและจำหน่ายโดย บริษัท ทิพย์มงคล 555 จำกัด (Thipmongkol 555 Co., Ltd.) จังหวัดสระบุรี ประเทศไทย — รองรับภาษาไทย, English (`/en/`), และ 简体中文 (`/zh/`)
 
 ข้อเท็จจริงหลัก (น้ำมังคุด):
 - สินค้า: น้ำมังคุดเข้มข้น ผสมน้ำผลไม้และสมุนไพร รวม 24 ชนิด ขวด 250 มล.
@@ -9,7 +9,7 @@
 - มาตรฐาน: อย., GMP, HACCP, ฮาลาล; มังคุดจากสวน Organic Thailand
 - ราคา (รวมค่าส่ง): 2 ขวด 700 บาท, 3 ขวด 1,000 บาท, 6 ขวด 2,000 บาท, 12 ขวด 3,600 บาท; ราคาปกติขวดละ 360 บาท
 - วิธีดื่ม: ครั้งละ 20–30 ซีซี วันละ 2 ครั้ง ตอนท้องว่าง ตามด้วยน้ำอุ่น
-- สั่งซื้อ: LINE @thipmongkol, โทร 092-104-5555; ส่งฟรี เก็บเงินปลายทาง
+- สั่งซื้อ: LINE @thipmongkol, โทร +66 92-104-5555 (092-104-5555); ส่งฟรี เก็บเงินปลายทางในไทย
 - ที่อยู่: 29/9 หมู่ 7 ถนนเทศบาล ต.ห้วยทราย อ.หนองแค จ.สระบุรี 18230
 - เป็นเครื่องดื่ม ไม่ใช่ยา ไม่มีวัตถุประสงค์เพื่อรักษาโรค
 
@@ -22,10 +22,28 @@
 - 100 กรัม; เปลือกมังคุด + ดอกเกลือ + สมุนไพรไทย; ไม่ผสมสี สีจากเปลือกมังคุด; เนื้อแข็ง ฟองเยอะ
 - ผลิตโดย บริษัท รุจิรา สยามโฮลดิ้ง จำกัด
 
-## หน้าหลัก
+## หน้าหลัก (ภาษาไทย)
 - [น้ำมังคุด ตรา พนารินทร์](https://www.panarint.com/nam-mangkhut-panarin/): ข้อมูลสินค้า ส่วนประกอบ 24 ชนิด ราคา วิธีดื่ม
 - [ยาสีฟันสมุนไพร ตรา พนารินทร์](https://www.panarint.com/ya-si-fan-panarin/): สมุนไพร 9 ชนิด วิธีใช้ ข้อมูลฉลาก
 - [สบู่มังคุด ดอกเกลือ ตรา พนารินทร์](https://www.panarint.com/sabu-mangkhut-panarin/): ส่วนผสม จุดเด่น ข้อมูลฉลาก
 - [คำถามที่พบบ่อย](https://www.panarint.com/faq/): คำตอบเรื่องราคา การสั่งซื้อ การเก็บรักษา
 - [เกี่ยวกับเรา](https://www.panarint.com/about/): ประวัติบริษัท มาตรฐาน ผู้ก่อตั้ง
 - [ติดต่อและตัวแทนจำหน่าย](https://www.panarint.com/contact/): ช่องทางสั่งซื้อและตัวแทนทั่วประเทศ
+
+## English Pages
+- [PANARIN Home (EN)](https://www.panarint.com/en/)
+- [PANARIN Mangosteen Juice](https://www.panarint.com/en/mangosteen-juice/)
+- [PANARIN Natural Herbal Toothpaste](https://www.panarint.com/en/herbal-toothpaste/)
+- [PANARIN Mangosteen & Sea Salt Soap](https://www.panarint.com/en/mangosteen-salt-soap/)
+- [About Thipmongkol 555](https://www.panarint.com/en/about/)
+- [FAQ](https://www.panarint.com/en/faq/)
+- [Contact & Dealers](https://www.panarint.com/en/contact/)
+
+## 简体中文页面
+- [PANARIN 帕纳琳首页 (中文)](https://www.panarint.com/zh/)
+- [浓缩山竹汁](https://www.panarint.com/zh/mangosteen-juice/)
+- [天然草本牙膏](https://www.panarint.com/zh/herbal-toothpaste/)
+- [山竹海盐之花手工皂](https://www.panarint.com/zh/mangosteen-salt-soap/)
+- [关于我们](https://www.panarint.com/zh/about/)
+- [常见问题](https://www.panarint.com/zh/faq/)
+- [联系订购与合作](https://www.panarint.com/zh/contact/)

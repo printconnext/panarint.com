@@ -6,10 +6,16 @@
   <title>เกี่ยวกับ บริษัท ทิพย์มงคล 555 จำกัด ผู้ผลิตน้ำมังคุด ตรา พนารินทร์</title>
   <meta name="description" content="ประวัติบริษัท ทิพย์มงคล 555 จำกัด ก่อตั้ง 15 กุมภาพันธ์ 2561 โดย พันโท (ดร.) ไพโรจน์ พนารินทร์ ผู้ผลิตน้ำมังคุด ตรา พนารินทร์ มาตรฐาน GMP HACCP อย. ฮาลาล และสวนมังคุดอินทรีย์">
   <link rel="canonical" href="https://www.panarint.com/about/">
+  <link rel="alternate" hreflang="th" href="https://www.panarint.com/about/">
+  <link rel="alternate" hreflang="en" href="https://www.panarint.com/en/about/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://www.panarint.com/zh/about/">
+  <link rel="alternate" hreflang="x-default" href="https://www.panarint.com/about/">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#003078">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="th_TH">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
   <meta property="og:site_name" content="PANARIN ตรา พนารินทร์">
   <meta property="og:title" content="เกี่ยวกับ บริษัท ทิพย์มงคล 555 จำกัด ผู้ผลิตน้ำมังคุด ตรา พนารินทร์">
   <meta property="og:description" content="ประวัติบริษัท ทิพย์มงคล 555 จำกัด ก่อตั้ง 15 กุมภาพันธ์ 2561 โดย พันโท (ดร.) ไพโรจน์ พนารินทร์ ผู้ผลิตน้ำมังคุด ตรา พนารินทร์ มาตรฐาน GMP HACCP อย. ฮาลาล และสวนมังคุดอินทรีย์">
@@ -24,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Kanit:wght@600;700;800&family=Prompt:wght@400;600&display=swap">
-  <link rel="stylesheet" href="/assets/css/site.css?v=2">
+  <link rel="stylesheet" href="/assets/css/site.css?v=3">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -81,9 +87,6 @@
         <img src="/assets/img/thipmongkol-555-logo-160.webp" width="160" height="123" alt="ตราทิพย์มงคล 555">
         <span class="brand__name"><span class="brand__word">PANARIN</span><span class="brand__sub">ตรา พนารินทร์</span></span>
       </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="เปิดเมนู">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
       <nav class="nav" id="site-nav" aria-label="เมนูหลัก">
         <a href="/">หน้าแรก</a>
         <a href="/nam-mangkhut-panarin/">น้ำมังคุด</a>
@@ -93,7 +96,22 @@
         <a href="/faq/">คำถามที่พบบ่อย</a>
         <a href="/contact/">ติดต่อ</a>
       </nav>
+      <details class="lang-switch">
+        <summary aria-label="เลือกภาษา">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>TH</span>
+          <svg class="lang-switch__caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <ul class="lang-switch__menu">
+          <li><a href="/about/" hreflang="th" lang="th" class="is-active" aria-current="true"><span class="lang-switch__code">TH</span><span class="lang-switch__name">ภาษาไทย</span></a></li>
+          <li><a href="/en/about/" hreflang="en" lang="en"><span class="lang-switch__code">EN</span><span class="lang-switch__name">English</span></a></li>
+          <li><a href="/zh/about/" hreflang="zh-Hans" lang="zh-Hans"><span class="lang-switch__code">中文</span><span class="lang-switch__name">简体中文</span></a></li>
+        </ul>
+      </details>
       <a class="btn btn--ink btn--header" href="https://line.me/R/ti/p/@thipmongkol" rel="noopener" target="_blank">สั่งซื้อทาง LINE</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="เปิดเมนู" data-label-open="เปิดเมนู" data-label-close="ปิดเมนู">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
     </div>
   </header>
 
@@ -288,12 +306,13 @@
       </div>
       <div class="footer-bottom">
         <span>© 2569 บริษัท ทิพย์มงคล 555 จำกัด สงวนลิขสิทธิ์</span>
+        <nav class="footer-langs" aria-label="เลือกภาษา"><span class="footer-langs__current" lang="th">ภาษาไทย</span> · <a href="/en/about/" hreflang="en" lang="en">English</a> · <a href="/zh/about/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav>
         <span>PANARIN ตรา พนารินทร์</span>
       </div>
     </div>
   </footer>
 
   <a class="btn btn--gold float-cta" href="https://line.me/R/ti/p/@thipmongkol" target="_blank" rel="noopener">สั่งซื้อทาง LINE</a>
-  <script src="/assets/js/site.js" defer></script>
+  <script src="/assets/js/site.js?v=2" defer></script>
 </body>
 </html>
