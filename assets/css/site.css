@@ -31,6 +31,38 @@ html[lang^="zh"] {
   --font-display: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   --font-body: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
 }
+html[lang="ja"] {
+  --font-display: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  --font-body: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+}
+html[lang="ko"] {
+  --font-display: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-body: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+html[lang="hi"] {
+  --font-display: "Noto Sans Devanagari", sans-serif;
+  --font-body: "Noto Sans Devanagari", sans-serif;
+}
+html[lang="km"] {
+  --font-display: "Noto Sans Khmer", sans-serif;
+  --font-body: "Noto Sans Khmer", sans-serif;
+}
+html[lang="my"] {
+  --font-display: "Noto Sans Myanmar", sans-serif;
+  --font-body: "Noto Sans Myanmar", sans-serif;
+}
+html[lang="ar"] {
+  --font-display: "Noto Sans Arabic", Tahoma, sans-serif;
+  --font-body: "Noto Sans Arabic", Tahoma, sans-serif;
+}
+html[lang="ru"] {
+  --font-display: "Noto Sans", sans-serif;
+  --font-body: "Noto Sans", sans-serif;
+}
+html[lang="vi"] {
+  --font-display: "Be Vietnam Pro", sans-serif;
+  --font-body: "Be Vietnam Pro", sans-serif;
+}
 
 :root {
 
@@ -118,9 +150,13 @@ p { margin: 0 0 var(--space-2); }
   position: absolute;
   right: 0;
   top: calc(100% + 8px);
-  min-width: 164px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(156px, 1fr));
+  gap: 4px;
+  max-height: 75vh;
+  overflow-y: auto;
   margin: 0;
-  padding: 6px;
+  padding: 8px;
   list-style: none;
   background: var(--white);
   border: 1px solid var(--sky-300);
@@ -128,15 +164,18 @@ p { margin: 0 0 var(--space-2); }
   box-shadow: var(--shadow-card);
   z-index: 60;
 }
+@media (max-width: 440px) {
+  .lang-switch__menu { grid-template-columns: 1fr; min-width: 180px; }
+}
 .lang-switch__menu a {
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 9px 12px;
+  gap: 8px;
+  padding: 8px 10px;
   border-radius: 10px;
   text-decoration: none;
   color: var(--ink);
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 600;
   white-space: nowrap;
 }
@@ -150,14 +189,25 @@ p { margin: 0 0 var(--space-2); }
   border-radius: 6px;
   background: var(--ink);
   color: var(--white);
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
+  flex-shrink: 0;
 }
 .lang-switch__menu a.is-active .lang-switch__code { background: var(--cap-gold); color: var(--ink); }
 
-.footer-langs { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.footer-langs { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
 .footer-langs__current { color: var(--cap-gold); font-weight: 600; }
+
+/* RTL adjustments (Arabic) */
+[dir="rtl"] .brand { margin-right: 0; margin-left: auto; }
+[dir="rtl"] .lang-switch__menu { right: auto; left: 0; }
+[dir="rtl"] .facts th, [dir="rtl"] .facts td { text-align: right; }
+[dir="rtl"] .prose ul { padding-left: 0; padding-right: 1.2em; }
+[dir="rtl"] .float-cta { right: auto; left: 16px; }
+[dir="rtl"] .breadcrumb li + li::before { content: "‹"; margin-right: 0; margin-left: 6px; }
+[dir="rtl"] .skip-link { left: auto; right: -9999px; }
+[dir="rtl"] .skip-link:focus { left: auto; right: 8px; }
 
 @media (max-width: 1120px) {
   .nav-toggle { display: inline-flex; }

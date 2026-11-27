@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "tools"
 SITE = "https://www.panarint.com"
 IMG = "/assets/img/site"
-CSS_VERSION = "3"
+CSS_VERSION = "4"
 JS_VERSION = "2"
 
 i18n = json.loads((TOOLS / "i18n.json").read_text(encoding="utf-8"))
@@ -39,7 +39,7 @@ DEFAULT_LANG = i18n["default_lang"]
 esc = html.escape
 
 HEAD = """<!doctype html>
-<html lang="{html_lang}">
+<html lang="{html_lang}"{dir_attr}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -334,8 +334,10 @@ def main():
                 if other["code"] != code
             )
             extra = meta.get("extra_head", "")
+            dir_attr = f' dir="{lang["dir"]}"' if lang.get("dir") else ""
             head_html = HEAD.format(
                 html_lang=lang["html_lang"],
+                dir_attr=dir_attr,
                 title=esc(meta["title"]),
                 description=esc(meta["description"]),
                 canonical_tag=canonical_tag,

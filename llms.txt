@@ -1,6 +1,6 @@
 # PANARIN ตรา พนารินทร์ — น้ำมังคุด ยาสีฟันสมุนไพร และสบู่มังคุด
 
-> เว็บไซต์ทางการของผลิตภัณฑ์ ตรา พนารินทร์ (PANARIN) ได้แก่ น้ำมังคุด ยาสีฟันสมุนไพร และสบู่มังคุด ดอกเกลือ ผลิตและจำหน่ายโดย บริษัท ทิพย์มงคล 555 จำกัด (Thipmongkol 555 Co., Ltd.) จังหวัดสระบุรี ประเทศไทย — รองรับภาษาไทย, English (`/en/`), และ 简体中文 (`/zh/`)
+> เว็บไซต์ทางการของผลิตภัณฑ์ ตรา พนารินทร์ (PANARIN) ได้แก่ น้ำมังคุด ยาสีฟันสมุนไพร และสบู่มังคุด ดอกเกลือ ผลิตและจำหน่ายโดย บริษัท ทิพย์มงคล 555 จำกัด (Thipmongkol 555 Co., Ltd.) จังหวัดสระบุรี ประเทศไทย — รองรับ 12 ภาษา (TH, EN, ZH, RU, HI, KO, KM, VI, JA, MS, MY, AR)
 
 ข้อเท็จจริงหลัก (น้ำมังคุด):
 - สินค้า: น้ำมังคุดเข้มข้น ผสมน้ำผลไม้และสมุนไพร รวม 24 ชนิด ขวด 250 มล.
@@ -30,20 +30,16 @@
 - [เกี่ยวกับเรา](https://www.panarint.com/about/): ประวัติบริษัท มาตรฐาน ผู้ก่อตั้ง
 - [ติดต่อและตัวแทนจำหน่าย](https://www.panarint.com/contact/): ช่องทางสั่งซื้อและตัวแทนทั่วประเทศ
 
-## English Pages
-- [PANARIN Home (EN)](https://www.panarint.com/en/)
-- [PANARIN Mangosteen Juice](https://www.panarint.com/en/mangosteen-juice/)
-- [PANARIN Natural Herbal Toothpaste](https://www.panarint.com/en/herbal-toothpaste/)
-- [PANARIN Mangosteen & Sea Salt Soap](https://www.panarint.com/en/mangosteen-salt-soap/)
-- [About Thipmongkol 555](https://www.panarint.com/en/about/)
-- [FAQ](https://www.panarint.com/en/faq/)
-- [Contact & Dealers](https://www.panarint.com/en/contact/)
-
-## 简体中文页面
-- [PANARIN 帕纳琳首页 (中文)](https://www.panarint.com/zh/)
-- [浓缩山竹汁](https://www.panarint.com/zh/mangosteen-juice/)
-- [天然草本牙膏](https://www.panarint.com/zh/herbal-toothpaste/)
-- [山竹海盐之花手工皂](https://www.panarint.com/zh/mangosteen-salt-soap/)
-- [关于我们](https://www.panarint.com/zh/about/)
-- [常见问题](https://www.panarint.com/zh/faq/)
-- [联系订购与合作](https://www.panarint.com/zh/contact/)
+## Language Editions (12 Languages)
+- [ภาษาไทย (TH)](https://www.panarint.com/)
+- [English (EN)](https://www.panarint.com/en/)
+- [简体中文 (ZH)](https://www.panarint.com/zh/)
+- [Русский (RU)](https://www.panarint.com/ru/)
+- [हिन्दी (HI)](https://www.panarint.com/hi/)
+- [한국어 (KO)](https://www.panarint.com/ko/)
+- [ភាសាខ្មែរ (KM)](https://www.panarint.com/km/)
+- [Tiếng Việt (VI)](https://www.panarint.com/vi/)
+- [日本語 (JA)](https://www.panarint.com/ja/)
+- [Bahasa Melayu (MS)](https://www.panarint.com/ms/)
+- [မြန်မာဘာသာ (MY)](https://www.panarint.com/my/)
+- [العربية (AR)](https://www.panarint.com/ar/)
