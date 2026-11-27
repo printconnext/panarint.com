@@ -1,7 +1,9 @@
 RewriteEngine On
 
 # One canonical host: https://www.panarint.com
-RewriteCond %{HTTP_HOST} ^panarint\.com$ [NC]
+# Every other host (panarint.com, panarin.shop, panarin.store, panarin.online
+# and their www.) gets a 301 to the same path on www.panarint.com
+RewriteCond %{HTTP_HOST} !^www\.panarint\.com$ [NC]
 RewriteRule ^(.*)$ https://www.panarint.com/$1 [R=301,L]
 
 # Source files and repo metadata are not part of the public site
